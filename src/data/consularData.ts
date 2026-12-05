@@ -1,11 +1,17 @@
+import heroVerificationImg from '../assets/images/hero_consular_verification_1795784107940.jpg';
+import heroConsultantImg from '../assets/images/hero_consultant_desk_1795784113690.jpg';
+import educationalDocsImg from '../assets/images/service_educational_docs_1795784115090.jpg';
+import commercialTradeImg from '../assets/images/service_commercial_trade_1795784116915.jpg';
+import personalPassportImg from '../assets/images/service_personal_passport_1795784117632.jpg';
+
 export type DocumentCategoryId = 'educational' | 'personal' | 'commercial' | 'pcc';
 
 export const ASSETS = {
-  heroVerification: '/src/assets/images/hero_consular_verification_1795784107940.jpg',
-  heroConsultant: '/src/assets/images/hero_consultant_desk_1795784113690.jpg',
-  educationalDocs: '/src/assets/images/service_educational_docs_1795784115090.jpg',
-  commercialTrade: '/src/assets/images/service_commercial_trade_1795784116915.jpg',
-  personalPassport: '/src/assets/images/service_personal_passport_1795784117632.jpg',
+  heroVerification: heroVerificationImg,
+  heroConsultant: heroConsultantImg,
+  educationalDocs: educationalDocsImg,
+  commercialTrade: commercialTradeImg,
+  personalPassport: personalPassportImg,
 } as const;
 
 export const CONTACT_INFO = {
