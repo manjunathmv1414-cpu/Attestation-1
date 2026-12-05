@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Consular",
+  "description": "Premium Embassy Attestation & Apostille Services in Bangalore, India for educational, personal, commercial, and PCC document authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
